@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <p id="numbers"></p>
+    <button onclick="ascending()">ascending order</button>
+    <button onclick="descending()">descending order</button>
+    <script>
+        names = [75,677569,7667,5,67,93,68734,1,5]
+        document.getElementById("numbers").innerHTML = names;
+        function ascending() {
+            names.sort(function (a, b) { return a - b })
+            document.getElementById("numbers").innerHTML = names;
+        }
+        function descending() {
+            names.sort(function (a, b) { return b - a })
+            document.getElementById("numbers").innerHTML = names;
+        }
+    </script>
+</body>
+</html>
